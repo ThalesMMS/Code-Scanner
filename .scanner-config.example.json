@@ -1,14 +1,14 @@
 {
   "code_extensions": [
-    ".py",
-    ".js",
-    ".ts",
-    ".jsx",
-    ".tsx",
-    ".java",
-    ".rs",
-    ".go",
-    ".csv"
+    "py",
+    "js",
+    "ts",
+    "jsx",
+    "tsx",
+    "java",
+    "rs",
+    "go",
+    "csv"
   ],
   "ignore_dirs": [
     "node_modules",
@@ -18,21 +18,15 @@
     ".git"
   ],
   "ignore_files": [
-    "*.log",
-    "*.lock",
-    ".DS_Store"
+    ".ds_store"
   ],
   "ignore_extensions": [
-    ".pyc",
-    ".png",
-    ".jpg",
-    ".gif"
+    "log",
+    "lock",
+    "pyc",
+    "png",
+    "jpg",
+    "gif"
   ],
-  "target_subdirs": [
-    "src",
-    "lib",
-    "app"
-  ],
-  "max_file_size": 1048576,
-  "include_hidden": false
+  "max_file_size": 1048576
 }
